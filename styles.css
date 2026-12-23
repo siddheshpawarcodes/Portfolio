@@ -207,3 +207,10 @@ main { margin-left: var(--rail); }
   .line > span, .marquee div { animation: none; }
   .pause { display: none; }
 }
+
+/* short sideways screens: keep the contact panel's buttons on screen */
+@media (max-height: 759px) {
+  .sideways .contact { gap: 20px; }
+  .sideways .contact .giant { font-size: min(15vw, 21vh); }
+  .sideways .contact-info ul { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 28px; max-width: 62%; }
+}
