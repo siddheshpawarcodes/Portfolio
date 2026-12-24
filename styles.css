@@ -107,6 +107,8 @@ main { margin-left: var(--rail); }
 .show-breath { background: linear-gradient(160deg, #f1f3ff, #d5dcff 60%, #e9ddff); }
 .show-gentle { background: linear-gradient(160deg, #f3fafa, #cfe6e6 60%, #e7eef7); }
 .show-echo { background: linear-gradient(160deg, #fffaf0, #ffe9bd 60%, #e9e6fb); }
+.show-comfy { background: linear-gradient(160deg, #fdf8f0, #f3e2c7 60%, #f6e0dc); }
+.show-comfy .phone { border-radius: 24px; } /* Android shot: keep its status bar */
 .show-text { display: grid; gap: 14px; align-content: center; max-width: 34ch; }
 .show h3 { font: clamp(27px, 3vw, 50px)/1.12 var(--display); }
 .show .meta { color: #8a2f0c; }
