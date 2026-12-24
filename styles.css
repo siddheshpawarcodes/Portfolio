@@ -80,8 +80,6 @@ main { margin-left: var(--rail); }
 .hero-foot { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; font-size: 14px; }
 .scroll-cue { font: 26px var(--serif); text-transform: uppercase; }
 .button { display: inline-block; background: var(--accent); color: var(--ink); padding: 12px 20px; font: 500 12px var(--mono); text-transform: uppercase; text-decoration: none; }
-.sticker { flex: none; width: clamp(140px, min(22vw, 36vh), 320px); aspect-ratio: 1; display: grid; place-items: center; background: var(--accent); padding: 9px; rotate: 6deg; clip-path: polygon(8% 4%, 31% 9%, 52% 0, 74% 7%, 95% 3%, 91% 29%, 100% 51%, 93% 72%, 97% 96%, 70% 92%, 48% 100%, 27% 93%, 3% 97%, 8% 70%, 0 47%, 6% 24%); }
-.sticker span { width: 100%; height: 100%; display: grid; place-items: center; background: var(--cream) center / cover; color: var(--ink); font: clamp(44px, 7vw, 100px) var(--shout); clip-path: inherit; }
 
 /* about */
 .about { display: flex; flex-direction: column; gap: 40px; }
@@ -161,6 +159,20 @@ main { margin-left: var(--rail); }
 /* stacked layout: phones, short windows, reduced motion, no JavaScript */
 .title-panel { padding-block: 120px; }
 
+/* hero illustration: right half on wide screens, poster on top on narrow ones */
+.hero { isolation: isolate; }
+.hero-intro { margin-bottom: auto; }
+.hero-art { overflow: hidden; z-index: -1; }
+.hero-art img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; animation: settle 1.8s cubic-bezier(.2, .7, .2, 1) both; }
+@keyframes settle { from { scale: 1.1; } }
+@media (min-width: 900px) {
+  .hero-art { position: absolute; inset: 0 0 0 auto; width: 48%; mask-image: linear-gradient(to right, transparent, #000 34%); }
+  .hero-foot { max-width: 56%; }
+}
+@media (max-width: 899px) {
+  .hero-art { order: -1; flex: none; height: max(54svh, 340px); margin: -56px calc(-1 * var(--pad)) -120px; mask-image: linear-gradient(#000 60%, transparent 96%); }
+}
+
 /* sideways story: script.js adds .sideways when the screen suits it */
 .sideways .pin { position: sticky; top: 0; height: 100vh; height: 100dvh; overflow: clip; }
 .sideways .track { display: flex; height: 100%; width: max-content; position: relative; will-change: transform; }
@@ -172,8 +184,6 @@ main { margin-left: var(--rail); }
 .sideways .show .chapter { margin-bottom: 40px; }
 .sideways .stage { flex: 1; height: 100%; }
 .sideways .phone { width: auto; height: min(84vh, 760px); }
-.sideways .hero .sticker { position: absolute; right: 8vw; top: 46%; }
-.sideways .hero-intro { position: absolute; right: var(--pad); top: var(--pad); max-width: 24ch; }
 .sideways .about { width: max(1000px, calc(100vw - var(--rail))); flex-direction: row; align-items: center; justify-content: space-around; }
 .sideways .about .chapter { position: absolute; top: var(--pad); left: var(--pad); }
 .sideways .projects { flex-direction: row; align-items: center; width: max-content; gap: 5vw; }
@@ -196,7 +206,6 @@ main { margin-left: var(--rail); }
   .rail-name { writing-mode: horizontal-tb; rotate: none; }
   .progress { width: 100%; height: 3px; top: auto; bottom: 0; transform-origin: left; scale: var(--progress, 0) 1; }
   .hero { min-height: calc(100svh - 56px); }
-  .hero .sticker { align-self: flex-end; }
   .panel { padding-block: 56px; }
   .services { padding: 0; }
   .contact { min-height: 80svh; }
@@ -204,7 +213,7 @@ main { margin-left: var(--rail); }
 
 @media (prefers-reduced-motion: reduce) {
   .loader { display: none; }
-  .line > span, .marquee div { animation: none; }
+  .line > span, .marquee div, .hero-art img { animation: none; }
   .pause { display: none; }
 }
 

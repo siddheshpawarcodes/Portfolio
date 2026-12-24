@@ -5,7 +5,6 @@ const ME = {
   resume: 'Siddhesh-Pawar-Resume.pdf', // web copy, without the phone number
   location: '',  // e.g. 'Pune, India'
   timeZone: '',  // e.g. 'Asia/Kolkata' — shows your local time
-  photo: 'photo.webp',
 };
 
 for (const el of document.querySelectorAll('[data-me]')) {
@@ -16,11 +15,6 @@ for (const el of document.querySelectorAll('[data-me]')) {
   if (key === 'location') el.textContent = value;
   else el.href = key === 'email' ? `mailto:${value}` : value;
   if (key === 'email' && !el.textContent) el.textContent = value;
-}
-if (ME.photo) {
-  const face = document.querySelector('[data-photo]');
-  face.textContent = '';
-  face.style.backgroundImage = `url("${ME.photo}")`;
 }
 if (ME.timeZone) {
   const clock = document.querySelector('.clock');
