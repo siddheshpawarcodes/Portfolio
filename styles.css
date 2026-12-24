@@ -106,6 +106,7 @@ main { margin-left: var(--rail); }
 .show-planner { background: linear-gradient(160deg, #eefcff, #c3f4ee 60%, #d6ffe0); }
 .show-breath { background: linear-gradient(160deg, #f1f3ff, #d5dcff 60%, #e9ddff); }
 .show-gentle { background: linear-gradient(160deg, #f3fafa, #cfe6e6 60%, #e7eef7); }
+.show-echo { background: linear-gradient(160deg, #fffaf0, #ffe9bd 60%, #e9e6fb); }
 .show-text { display: grid; gap: 14px; align-content: center; max-width: 34ch; }
 .show h3 { font: clamp(27px, 3vw, 50px)/1.12 var(--display); }
 .show .meta { color: #8a2f0c; }
