@@ -10,9 +10,9 @@
   <meta name="description" content="Siddhesh Pawar builds cross-platform mobile apps for Android and iOS with Flutter.">
   <meta property="og:title" content="Siddhesh Pawar — Flutter Mobile Developer">
   <meta property="og:description" content="Cross-platform mobile apps with Flutter.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%232f2b27'/><text x='16' y='23' font-family='serif' font-size='19' text-anchor='middle' fill='%23faf8f3'>SP</text></svg>">
-  <link rel="preload" href="fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%232f2b27'/><text x='16' y='23' font-family='sans-serif' font-weight='bold' font-size='17' text-anchor='middle' fill='%23faf8f3'>SP</text></svg>">
+  <link rel="preload" href="fonts/dela-gothic-one.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/rubik.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
@@ -23,7 +23,7 @@
 
   <header class="rail">
     <button class="burger" type="button" aria-label="Open menu"><i></i><i></i><i></i></button>
-    <span class="rail-text">Folio — Edition</span>
+    <span aria-hidden="true"></span>
     <a class="rail-name" href="#home">Siddhesh Pawar</a>
     <span class="rail-text rail-year">© 2026</span>
     <span class="progress" aria-hidden="true"></span>
@@ -55,15 +55,13 @@
           <div class="hero-foot">
             <p>Flutter · Dart<br><span data-me="location" hidden></span> <span class="clock"></span></p>
             <p>Open to<br>new opportunities</p>
-            <p><a class="button" data-me="resume" target="_blank" rel="noopener noreferrer" hidden>Résumé ↗</a> <a class="button ghost" data-me="email" hidden>Say hi ✦</a></p>
+            <p><a class="button" data-me="resume" target="_blank" rel="noopener noreferrer" hidden>Resume</a> <a class="button ghost" data-me="email" hidden>Say hi</a></p>
             <p class="scroll-cue">Keep scrolling</p>
           </div>
         </section>
 
         <section class="panel full paper about" id="about">
-          <p class="chapter">Chapter I</p>
           <div class="about-main">
-            <p class="label">about.md</p>
             <h2 class="shout">Hey there</h2>
             <p class="lead">I’m Siddhesh, a Flutter developer who has spent 3+ years turning “can the app also do this?” into “yep, it can.” Mobile up front, and the services behind it too.</p>
             <a class="arrow" href="https://github.com/siddheshpawarcodes" target="_blank" rel="noopener noreferrer">Snoop through my GitHub →</a>
@@ -79,7 +77,7 @@
 
         <article class="panel show show-planner" id="work">
           <div class="show-text">
-            <p class="chapter">Chapter II</p><p class="meta">01 · Flutter · Riverpod · Drift</p>
+            <ul class="chips"><li>Flutter</li><li>Riverpod</li><li>Drift</li></ul>
             <h3>Planner</h3>
             <p>A time manager for Android and iOS that listens. Tell it what you need to do, it finds room in your day, and it keeps you honest about how long things really take.</p>
           </div>
@@ -93,7 +91,7 @@
 
         <article class="panel show show-breath">
           <div class="show-text">
-            <p class="meta">02 · Flutter · Offline</p>
+            <ul class="chips"><li>Flutter</li><li>Offline</li></ul>
             <h3>Breath Again</h3>
             <p>A quit-smoking companion for the tough moments: calm audio sessions, a tracker and a journal. No accounts, no analytics, nobody watching.</p>
             <p class="links"><a href="https://github.com/siddheshpawarcodes/Breathe-again" target="_blank" rel="noopener noreferrer">Code ↗</a></p>
@@ -108,7 +106,7 @@
 
         <article class="panel show show-field">
           <div class="show-text">
-            <p class="meta">03 · Flutter · GetX · Hive</p>
+            <ul class="chips"><li>Flutter</li><li>GetX</li><li>Hive</li></ul>
             <h3>Field Questionnaire</h3>
             <p>Site-visit checklists that don’t care about your Wi-Fi. Sign in, answer, and every submission is kept, even with zero bars.</p>
             <p class="links"><a href="https://github.com/siddheshpawarcodes/flutter_quiz_application" target="_blank" rel="noopener noreferrer">Code ↗</a></p>
@@ -129,7 +127,7 @@
 
           <article class="card taped">
             <div class="cover c-iron" aria-hidden="true"><span>Ironvoice</span></div>
-            <p class="meta">04 · TypeScript · React · Electron</p>
+            <ul class="chips"><li>TypeScript</li><li>React</li><li>Electron</li></ul>
             <h3>Ironvoice</h3>
             <p>Interview nerves, meet your practice partner: resume builder, job tracker and mock interviews, run by a small AI model on your own machine.</p>
             <p class="links">
@@ -140,7 +138,7 @@
 
           <article class="card taped">
             <div class="cover c-commit" aria-hidden="true"><span>Commit<br>&amp; Cry</span></div>
-            <p class="meta">05 · JavaScript · Python</p>
+            <ul class="chips"><li>JavaScript</li><li>Python</li></ul>
             <h3>CommitAndCry</h3>
             <p>From your first line of code to data structures and algorithms, in plain English, with thousands of practice problems. Tears optional.</p>
             <p class="links">
@@ -160,8 +158,7 @@
 
         <section class="panel services dark">
           <div class="services-intro">
-            <p class="chapter">Chapter III</p>
-            <p class="label">what I do</p>
+            <p class="chapter">What I do</p>
             <h2>You bring the everyday problem. I bring the app, and a few good questions.</h2>
           </div>
           <article><p class="num">01</p><h3>Cross-platform</h3><p>Write it once in Flutter, ship it to Android and iOS.</p></article>
@@ -171,8 +168,7 @@
         </section>
 
         <section class="panel experience paper">
-          <p class="chapter">Chapter IV</p>
-          <p class="label">where I’ve been</p>
+          <p class="chapter">Where I’ve been</p>
           <ol>
             <li><p class="meta">May 2026 – now</p><h3>Windowmaker Software</h3><p>Flutter Developer. A cross-platform measurement and quoting app: offline first, Bluetooth devices, multiple languages.</p></li>
             <li><p class="meta">Nov 2023 – May 2026</p><h3>SureLocal Technologies</h3><p>Software Developer. Led the Flutter front end and worked on Node.js APIs and PostgreSQL.</p></li>
@@ -181,8 +177,6 @@
         </section>
 
         <section class="panel toolkit paper">
-          <p class="chapter">Chapter V</p>
-          <p class="label">toolkit.json</p>
           <h2 class="shout">Toolkit</h2>
           <ul class="tags">
             <li>Flutter</li><li>Dart</li><li>Android</li><li>iOS</li><li>BLoC</li><li>Bluetooth LE</li><li>Node.js</li><li>PostgreSQL</li><li>Firebase</li><li>Riverpod</li><li>GetX</li><li>Drift</li><li>Hive</li>
@@ -194,17 +188,21 @@
         <section class="panel full dark contact" id="contact">
           <div class="torn" aria-hidden="true"></div>
           <div class="marquee" aria-hidden="true">
-            <div><span>Let’s talk ✦ Let’s talk ✦ Let’s talk ✦ </span><span>Let’s talk ✦ Let’s talk ✦ Let’s talk ✦ </span></div>
+            <div><span>Let’s talk • Let’s talk • Let’s talk • </span><span>Let’s talk • Let’s talk • Let’s talk • </span></div>
           </div>
-          <h2 class="giant">Next<br>Chapter</h2>
+          <h2 class="giant">Your turn</h2>
           <div class="contact-info">
-            <p>Hiring, or sitting on an idea? Say hello. The in-person version of me is the good one.</p>
-            <ul>
-              <li><a data-me="email" hidden></a></li>
-              <li><a data-me="resume" target="_blank" rel="noopener noreferrer" hidden>Résumé ↗</a></li>
-              <li><a data-me="linkedin" target="_blank" rel="noopener noreferrer" hidden>LinkedIn ↗</a></li>
-              <li><a href="https://github.com/siddheshpawarcodes" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
-            </ul>
+            <p>Got a role to fill or an app idea? Write to me.</p>
+            <div class="actions">
+              <a class="mail" data-me="email" hidden>
+                <svg class="ico plane" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 3 10.5l7 3.500 3.500 7zM10 14 21 3"/></svg>
+                <svg class="ico envelope" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3.500 7l8.500 6.500L20.500 7"/></svg>
+                <span><b>Send me a mail</b><small data-address></small></span>
+              </a>
+              <a class="tile tile-resume" data-me="resume" target="_blank" rel="noopener noreferrer" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M12 10v7M9 14.500l3 3 3-3"/></svg><b>Resume</b></a>
+              <a class="tile tile-linkedin" data-me="linkedin" target="_blank" rel="noopener noreferrer" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 11v5M8 8v.1M12 16v-5M12 13c0-2.500 4-2.800 4 0v3"/></svg><b>LinkedIn</b></a>
+              <a class="tile tile-github" href="https://github.com/siddheshpawarcodes" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 5l-4 14"/></svg><b>GitHub</b></a>
+            </div>
           </div>
           <p class="contact-foot">
             <button type="button" class="pause" aria-pressed="false">Pause motion</button>

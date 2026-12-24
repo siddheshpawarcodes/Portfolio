@@ -16,6 +16,17 @@ for (const el of document.querySelectorAll('[data-me]')) {
   else el.href = key === 'email' ? `mailto:${value}` : value;
   if (key === 'email' && !el.textContent) el.textContent = value;
 }
+document.querySelector('[data-address]').textContent = ME.email;
+const mail = document.querySelector('.mail');
+mail.addEventListener('click', (e) => {
+  // modified clicks and reduced motion keep the plain link
+  if (e.metaKey || e.ctrlKey || e.shiftKey || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  e.preventDefault();
+  if (mail.classList.contains('launched')) return;
+  mail.classList.add('launched');
+  setTimeout(() => (location.href = mail.href), 950);
+  setTimeout(() => mail.classList.remove('launched'), 2600);
+});
 if (ME.timeZone) {
   const clock = document.querySelector('.clock');
   const format = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: ME.timeZone });
